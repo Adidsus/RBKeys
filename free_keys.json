@@ -1,10 +1,6 @@
 {
   "keys": [
     {
-      "key": "DWPPZG9D",
-      "expiry": 1797823541
-    },
-    {
       "key": "SOCOKDGB",
       "expiry": 1797852702
     },
@@ -15,6 +11,10 @@
     {
       "key": "0KYOO1ZG",
       "expiry": 1797886839
+    },
+    {
+      "key": "MJP2IUA3",
+      "expiry": 1797911100
     }
   ]
 }
