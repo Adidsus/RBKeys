@@ -1,20 +1,16 @@
 {
   "keys": [
     {
-      "key": "WK6YD55G",
-      "expiry": 1798760840
-    },
-    {
-      "key": "1A1HDIZX",
-      "expiry": 1798778992
-    },
-    {
       "key": "GWQUVXC7",
       "expiry": 1798811344
     },
     {
       "key": "6KBUMDKZ",
       "expiry": 1798844647
+    },
+    {
+      "key": "QKZ0OQ2D",
+      "expiry": 1798866388
     }
   ]
 }
